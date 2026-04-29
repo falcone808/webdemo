@@ -1,0 +1,237 @@
+/* Global Styles */
+html {
+  font-size: 16px;
+}
+
+body {
+  background: #000;
+  color: #ccc;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+/* Anchor links styling with accessible focus states */
+.dark a {
+  color: #00ff90;
+  text-decoration: none;
+}
+
+.dark a:hover,
+.dark a:focus {
+  color: #0ff;
+  cursor: pointer;
+  outline: none;
+}
+
+/* Images */
+.dark img {
+  display: block;
+  margin: 10px auto;
+  border: 2px solid #00ff90;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Container Styling */
+#container {
+  width: 90%;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+/* Header / Title Styling */
+#container > div:first-of-type {
+  margin-bottom: 1.25rem;
+  text-align: center;
+  font-size: 1.125rem;
+  color: #00ff90;
+}
+
+/* Submission/Post Styling */
+.submission,
+div.submission { /* for legacy usage */
+  border: 4px solid #00f;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  overflow: hidden; /* ensures floated children are cleared */
+}
+
+.submission a.thumbnail {
+  float: left;
+  margin: 0 1.25rem 1.25rem 0;
+}
+
+.entry {
+  overflow: auto;
+  margin-bottom: 0.625rem;
+}
+
+/* Title and Meta Information */
+.entry .title a.title {
+  font-size: 1.25rem;
+  color: #00ff90;
+  font-weight: bold;
+}
+
+.entry .tagline {
+  font-size: 0.75rem;
+  color: #999;
+  margin-bottom: 0.5rem;
+}
+
+/* Table Styling (for any sortable tables) */
+table.sortable {
+  width: 100%;
+  margin-bottom: 1.25rem;
+  border-spacing: 0;
+  border: 1px solid #1a1a1a;
+  border-collapse: collapse;
+}
+
+table.sortable th,
+table.sortable td {
+  padding: 0.375rem 0.5rem;
+  text-align: left;
+  border: 1px solid #333;
+}
+
+table.sortable th {
+  background-color: #2b2b2b;
+  color: #00ff90;
+  font-weight: bold;
+}
+
+table.sortable tr.odd td {
+  background-color: #1e1e1e;
+}
+
+table.sortable tr.even td {
+  background-color: #151515;
+}
+
+table.sortable tr:hover td {
+  background-color: #222;
+}
+
+/* Comment Area Styling */
+.commentarea {
+  margin-top: 2.5rem;
+}
+
+/* Comments */
+.comment {
+  padding: 0.625rem;
+  margin: 0.5rem 0;
+  border: 2px solid #00ff90;
+  background-color: #111;
+}
+
+.comment .tagline {
+  font-size: 0.75rem;
+  color: #999;
+  margin-bottom: 0.25rem;
+}
+
+/* Nested Comment Indentation */
+.comment .noncollapsed {
+  margin-left: 1.25rem;
+}
+
+/* Flat-list Buttons (e.g., comment links) */
+ul.flat-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0 0 0;
+}
+
+ul.flat-list li {
+  display: inline;
+  margin-right: 0.625rem;
+}
+
+ul.flat-list li a {
+  color: #00ff90;
+  font-size: 0.75rem;
+  text-decoration: none;
+}
+
+ul.flat-list li a:hover,
+ul.flat-list li a:focus {
+  color: #0ff;
+  outline: none;
+}
+
+/* Footer Container */
+.footer-container {
+  margin-top: 2.5rem;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #555;
+  padding: 1.25rem 0;
+  border-top: 1px solid #333;
+}
+
+/* Download Buttons */
+.download-buttons {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.download-buttons a {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #00ff90;
+  color: #000;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.download-buttons a:hover,
+.download-buttons a:focus {
+  background-color: #0ff;
+  color: #000;
+}
+
+/* Mobile Optimizations & Responsive Enhancements */
+@media (max-width: 768px) {
+  .submission a.thumbnail {
+    float: none;
+    display: block;
+    margin: 0 auto 1rem;
+  }
+
+  .entry .title a.title {
+    font-size: 1.125rem;
+  }
+
+  #container > div:first-of-type {
+    font-size: 1rem;
+  }
+
+  /* Table adjustments for smaller screens */
+  table.sortable,
+  table.sortable th,
+  table.sortable td {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  
+  .download-buttons a {
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+  }
+  
+  ul.flat-list li {
+    font-size: 0.7rem;
+  }
+}
